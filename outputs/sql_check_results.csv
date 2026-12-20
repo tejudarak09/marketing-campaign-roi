@@ -1,0 +1,12 @@
+query,rows_returned,first_row
+schema + load,209,loaded 209 raw rows
+Q1: Row count and date range,1,209 | 2022-01-03 | 2025-12-29
+Q2: Missing values per column (why cleaning decisions matter here),1,3 | 9 | 50 | 80 | 57 | 65 | 64 | 59 | 50
+Q3: Complete-case rows (expected 0: every week misses at least one channel),1,0
+Q4: Total spend and spend share by channel (unpivot with UNION ALL),7,Google Ads | 12024860.0 | 23.0
+Q5: Weeks each channel was recorded vs missing,1,159 | 129 | 152 | 144 | 145 | 150 | 159
+"Q6: Sales by promotion type (raw averages, adjusted effects come from OLS)",4,Coupons | 66 | 64 | 2392405.41 | 153113946.0
+Q7: Yearly sales and channel spend,4,2022 | 52 | 51 | 123205635.0 | 2415796.76 | 13700590.0
+Q8: Holiday vs non-holiday weeks,2,0 | 197 | 2318597.6
+Q9: Top 5 sales weeks,5,2022-07-25 | Normal | 4339745.0
+Q10: Overall totals (sales/spend here is NOT channel ROI: most sales are baseline),1,206 | 477902161.0 | 51501440.0

@@ -1,0 +1,14 @@
+term,label,coefficient,std_error,t_stat,ci95_low_approx,ci95_high_approx,reliability_note
+intercept,Intercept (baseline sales/week),1469955.5442,220053.2216,6.68,1038651.2299,1901259.8586,
+instagram_spend,Instagram,7.0362,0.7015,10.03,5.6612,8.4111,
+google_ads_spend,Google Ads,5.571,0.479,11.631,4.6321,6.5098,
+tv_spend,TV,3.4475,0.895,3.852,1.6933,5.2017,
+youtube_spend,YouTube,3.008,0.965,3.117,1.1165,4.8995,
+newspaper_spend,Newspaper,24.6784,6.0692,4.066,12.7828,36.5741,UNRELIABLE: tiny spend base (~2% of spend); excluded from recommendation
+influencer_spend,Influencer,6.0069,1.3182,4.557,3.4232,8.5906,
+ott_spend,OTT,5.631,0.7968,7.067,4.0692,7.1928,
+competitor_spend,Competitor spend,-1.7493,0.6309,-2.773,-2.9858,-0.5129,
+holiday,Holiday flag,-26294.0107,92187.4831,-0.285,-206981.4777,154393.4562,
+promo_Coupons,Promotion: Coupons (vs BOGO),-41559.6523,58066.5891,-0.716,-155370.1669,72250.8622,
+promo_Flash Sale,Promotion: Flash Sale (vs BOGO),-127157.1092,90487.6536,-1.405,-304512.9102,50198.6918,
+promo_Normal,Promotion: Normal (vs BOGO),-93172.6604,55690.5455,-1.673,-202326.1295,15980.8087,

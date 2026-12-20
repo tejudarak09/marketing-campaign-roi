@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local databases / temp files
+*.db
+*.sqlite
+*.tmp
+
+# Power BI local file is built by you (see powerbi/PBIX_BUILD_GUIDE.md);
+# uncomment the next line if you don't want to commit it:
+# *.pbix

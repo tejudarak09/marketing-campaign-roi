@@ -1,0 +1,68 @@
+{
+  "dataset": "Kaggle nafees2006/mmm-dataset (CC0 Public Domain)",
+  "dataset_url": "https://www.kaggle.com/datasets/nafees2006/mmm-dataset",
+  "currency_note": "Dataset units only; currency not labelled in source",
+  "weeks_total": 209,
+  "date_start": "2022-01-03",
+  "date_end": "2025-12-29",
+  "weeks_in_regression": 206,
+  "weeks_dropped_missing_sales": 3,
+  "complete_case_rows": 0,
+  "missing_cells_total": 437,
+  "channels": [
+    "Instagram",
+    "Google Ads",
+    "TV",
+    "YouTube",
+    "Newspaper",
+    "Influencer",
+    "OTT"
+  ],
+  "total_sales_model_weeks": 477902161.0,
+  "total_channel_spend_model_weeks": 51501440.0,
+  "overall_sales_per_spend_not_roi": 9.2794,
+  "baseline_intercept_per_week": 1469955.54,
+  "r_squared": 0.5613,
+  "adjusted_r_squared": 0.5341,
+  "rmse": 289227.25,
+  "mae": 211681.72,
+  "marginal_sales_per_unit_spend": {
+    "Instagram": 7.0362,
+    "Google Ads": 5.571,
+    "TV": 3.4475,
+    "YouTube": 3.008,
+    "Newspaper": 24.6784,
+    "Influencer": 6.0069,
+    "OTT": 5.631
+  },
+  "spend_share_pct": {
+    "Google Ads": 23.0,
+    "Instagram": 21.88,
+    "OTT": 17.56,
+    "TV": 15.05,
+    "YouTube": 11.46,
+    "Influencer": 9.0,
+    "Newspaper": 2.05
+  },
+  "best_reliable_channel": "Instagram",
+  "lowest_reliable_channels": [
+    "YouTube",
+    "TV"
+  ],
+  "newspaper_coefficient_flagged_unreliable": 24.6784,
+  "competitor_spend_coefficient": -1.7493,
+  "holiday_coefficient": -26294.01,
+  "promotion_effect_vs_bogo": {
+    "BOGO": 0.0,
+    "Coupons": -41559.6523,
+    "Flash Sale": -127157.1092,
+    "Normal": -93172.6604
+  },
+  "sensitivity_median_fill_r_squared": 0.0796,
+  "scenario_shift_10pct_tv_youtube": {
+    "budget_shifted_total_period": 1363197.0,
+    "modelled_sales_gain_total_period": 3847289.09,
+    "modelled_sales_gain_per_week_avg": 18676.16,
+    "note": "Illustrative linear-model arithmetic, not a guarantee; assumes coefficients stay constant after the shift."
+  }
+}

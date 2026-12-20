@@ -1,0 +1,8 @@
+channel,column,weeks_with_spend_recorded,weeks_missing,total_spend,spend_share_pct,avg_spend_when_recorded,median_spend_when_recorded,max_weekly_spend,marginal_sales_per_unit_spend,std_error,t_stat
+Google Ads,google_ads_spend,129,80,12024860.0,23.0,93215.97,92830.0,126320.0,5.571,0.479,11.631
+Instagram,instagram_spend,159,50,11440220.0,21.88,71951.07,70760.0,104660.0,7.0362,0.7015,10.03
+OTT,ott_spend,159,50,9180190.0,17.56,57737.04,57220.0,82390.0,5.631,0.7968,7.067
+TV,tv_spend,152,57,7870450.0,15.05,51779.28,52175.0,73170.0,3.4475,0.895,3.852
+YouTube,youtube_spend,144,65,5989090.0,11.46,41590.9,42670.0,66780.0,3.008,0.965,3.117
+Influencer,influencer_spend,150,59,4706220.0,9.0,31374.8,31930.0,53180.0,6.0069,1.3182,4.557
+Newspaper,newspaper_spend,145,64,1069650.0,2.05,7376.9,7320.0,10180.0,24.6784,6.0692,4.066
